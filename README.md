@@ -1,4 +1,4 @@
-<img width="1600" height="761" alt="image (4)" src="https://github.com/user-attachments/assets/890407b8-4be2-4985-8df4-ec688ae1d772" /># 🤖 AI Customer Support Agent
+# 🤖 AI Customer Support Agent
 
 An AI-powered support agent that reads customer emails, understands what each person needs, and either **replies on its own** or **hands the conversation to a human**. Every email, ticket, and decision is saved so nothing gets lost.
 
@@ -38,6 +38,7 @@ Everything is tracked as a **ticket** with its full message history, so a person
 <img width="1600" height="761" alt="image (4)" src="https://github.com/user-attachments/assets/7225856c-4f35-4ba0-a374-9c8fc884969a" />
 
 
+### 4. Tables in Supabase
 <img width="895" height="780" alt="image (5)" src="https://github.com/user-attachments/assets/31f0cda3-8767-4d4d-818d-d9394a063777" />
 
 ---
