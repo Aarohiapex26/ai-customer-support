@@ -1,4 +1,4 @@
-# 🤖 AI Customer Support Agent
+<img width="1600" height="761" alt="image (4)" src="https://github.com/user-attachments/assets/890407b8-4be2-4985-8df4-ec688ae1d772" /># 🤖 AI Customer Support Agent
 
 An AI-powered support agent that reads customer emails, understands what each person needs, and either **replies on its own** or **hands the conversation to a human**. Every email, ticket, and decision is saved so nothing gets lost.
 
@@ -27,16 +27,18 @@ Everything is tracked as a **ticket** with its full message history, so a person
 
 
 ### 1. A customer sends an email
-![Customer email](docs/email.png)
+<img width="1492" height="137" alt="image (3)" src="https://github.com/user-attachments/assets/c9510645-811f-46eb-94cd-d252e300d5a7" />
+
 
 ### 2. The AI agent replies in the same thread
-![AI reply](docs/reply.png)
+<img width="1515" height="447" alt="image (2)" src="https://github.com/user-attachments/assets/330bd4e2-d60e-45bc-aa26-a1a909328013" />
+
 
 ### 3. Everything is saved in Supabase
-![Supabase tables](docs/supabase.png)
+<img width="1600" height="761" alt="image (4)" src="https://github.com/user-attachments/assets/7225856c-4f35-4ba0-a374-9c8fc884969a" />
 
-### 4. Live processing logs
-![Poller logs](docs/logs.png)
+
+<img width="895" height="780" alt="image (5)" src="https://github.com/user-attachments/assets/31f0cda3-8767-4d4d-818d-d9394a063777" />
 
 ---
 
