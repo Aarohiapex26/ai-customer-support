@@ -49,6 +49,7 @@ Everything is tracked as a **ticket** with its full message history, so a person
 - 🧠 **Smart triage:** classifies each message and chooses between replying and escalating
 - 📚 **Knowledge-base answers:** replies are grounded in company information, not invented
 - 🎫 **Ticketing:** each conversation becomes a ticket with every message attached
+- 🖥️ **Admin dashboard:**  a central web UI to view tickets, manage escalations, send human                                     replies, and edit the knowledge base
 - 🧾 **Event log:** every processed email is recorded with its outcome, attempts, and errors
 - 🛡️ **Built-in safeguards:** the agent never answers its own outgoing messages, and an email that keeps failing is retired after 3 attempts instead of looping forever
 - 🧪 **Evaluations:** a golden dataset of example emails to measure and improve quality
@@ -101,6 +102,7 @@ flowchart LR
 | 🧠 Language models | Gemini, Claude, or any supported model |
 | 📧 Email | Gmail API with OAuth |
 | 🗄️ Database | Supabase (PostgreSQL) |
+| 🖥️ Frontend  |  React Admin Dashboard  |
 | 🐳 Packaging | Docker |
 
 ---
@@ -118,19 +120,22 @@ flowchart LR
 
 ## 📁 Project structure
 
+## 📁 Project structure
+
 ```text
 ai-customer-support/
-├── app/                # 🧩 core application
-│   ├── config.py       #   settings
-│   ├── gmail.py        #   Gmail client (read, label, reply)
-│   ├── pipeline.py     #   message handling logic
-│   ├── poller.py       #   polling loop
+├── app/                   # 🧩 core application
+│   ├── config.py          #    settings
+│   ├── gmail.py           #    Gmail client (read, label, reply)
+│   ├── pipeline.py        #    message handling logic
+│   ├── poller.py          #    polling loop
 │   └── main.py
-├── evals/              # ✅ evaluation dataset and scripts
-├── knowledge_base/     # 📚 markdown files used as company knowledge
-├── scripts/            # 🛠️ helper scripts
-├── supabase/           # 🗄️ database migrations
-├── Dockerfile
+├── dashboard/             # 📊 admin & analytics dashboard
+├── evals/                 # ✅ evaluation dataset and scripts
+├── knowledge_base/        # 📚 markdown files used as company knowledge
+├── scripts/               # 🛠️ helper scripts
+├── supabase/              # 🗄️ database migrations
+├── dockerfile
 ├── docker-compose.yml
 └── pyproject.toml
 ```
@@ -144,9 +149,8 @@ ai-customer-support/
 - [x] Knowledge base
 - [x] Evaluation dataset
 - [x] Docker configuration
-- [ ] 🖥️ React admin dashboard for managing tickets
-- [ ] 🔔 Alerts when a ticket is escalated
-- [ ] 🌐 Always-on deployment
+- [x] 🖥️ React admin dashboard for managing tickets
+
 
 ---
 
