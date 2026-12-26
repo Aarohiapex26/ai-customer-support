@@ -41,6 +41,13 @@ Everything is tracked as a **ticket** with its full message history, so a person
 ### 4. Tables in Supabase
 <img width="895" height="780" alt="image (5)" src="https://github.com/user-attachments/assets/31f0cda3-8767-4d4d-818d-d9394a063777" />
 
+
+### 5. Admin Dashboard
+<img width="801" height="630" alt="image (7)" src="https://github.com/user-attachments/assets/6c8899ea-c01e-460b-9518-512129bf4c36" />
+
+
+<img width="1537" height="897" alt="image (8)" src="https://github.com/user-attachments/assets/493da68f-904e-4c2f-a99e-3242f7d24080" />
+
 ---
 
 ## ✨ Features
@@ -78,7 +85,7 @@ flowchart LR
 | 2️⃣ | The **pipeline** saves the message and creates or updates a ticket |
 | 3️⃣ | The **AI agent** classifies the message and looks up the knowledge base |
 | 4️⃣ | A reply is sent, or the ticket is escalated to a human |
-| 5️⃣ | The email is labeled `ai-processed` so it is never handled twice |
+| 5️⃣ | The email is labeled **AI-processed** so it is never handled twice |
 
 ---
 
@@ -120,8 +127,6 @@ flowchart LR
 
 ## 📁 Project structure
 
-## 📁 Project structure
-
 ```text
 ai-customer-support/
 ├── app/                   # 🧩 core application
@@ -149,7 +154,7 @@ ai-customer-support/
 - [x] Knowledge base
 - [x] Evaluation dataset
 - [x] Docker configuration
-- [x] 🖥️ React admin dashboard for managing tickets
+- [x] React admin dashboard for managing tickets
 
 
 ---
